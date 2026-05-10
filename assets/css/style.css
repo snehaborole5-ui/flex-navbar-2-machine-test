@@ -1,0 +1,126 @@
+:root {
+    --primary-color: #353b48;
+    --secondary-color: #f5f6fa;
+    --dark-color: #000;
+    --white-color: #fff; 
+    --base-fontSize: 1rem;
+    --hover-color: orange;
+}
+
+/* SASS (Syntatical Awesome Style Sheet) || LESS
+   It is a CSS preprocessor
+*/
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--primary-color);
+    font-family: 'Asap', sans-serif;
+}
+h1{
+    text-align: center;
+}
+
+a:is(:link, :visited){
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1180px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.row {
+    display: flex;
+}
+
+.col-12 {
+    padding: 0 15px;
+    width: 100%;
+}
+
+.section{ 
+    padding: 100px 0;
+}
+
+.pri-heading {
+    color: var(--white-color);
+    text-transform: capitalize;
+    margin-bottom: 25px;
+    font-size: 48px;
+}
+
+.navbar ul{
+    list-style: none;
+    background-color: var(--secondary-color);
+    display: flex;
+}
+
+.navbar ul li {
+    flex-grow: 1;
+}
+
+.navbar ul li a { 
+    display: block;
+    padding: 20px;
+    color: var(--dark-color);
+    text-transform: capitalize;
+    transition: all 0.4s ease-in-out;
+}
+
+.advanceMenu ul li a {
+    display: flex;
+}
+
+.advanceMenu ul li a div:nth-child(2) {
+    flex-grow: 1;
+}
+
+.advanceMenu ul li a div:nth-child(2) h3 {
+    font-size: 24px;
+}
+    
+.advanceMenu ul li a div:nth-child(2) p {
+   font-style: italic;
+}
+
+.navbar ul li a:is(:hover, :focus, :active){
+    background-color: var(--hover-color);
+    color: var(--white-color);
+}
+
+.toggleBtn {
+    display: none;
+    cursor: pointer;
+}
+@media (max-width: 600px) {
+  .navbar ul {
+    flex-direction: column;   
+}
+.pri-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ .toggleBtn {
+    display: block;
+    }
+}
+
+
+
+.navbar ul li a {
+    color: var(--dark-color);
+}
+
+.navbar ul li a i {
+    color: inherit;
+}
+
+
